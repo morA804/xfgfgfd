@@ -1,0 +1,5 @@
+{
+  "name": "Mora Chat",
+  "description": "An advanced AI chat application with subscription plans, credit system, and admin dashboard.",
+  "requestFramePermissions": []
+}

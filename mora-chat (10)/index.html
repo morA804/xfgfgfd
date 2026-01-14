@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <!-- عنوان الموقع -->
+    <title>Mora Chat - شات ذكاء اصطناعي مجاني</title>
+
+    <!-- وصف الموقع -->
+    <meta name="description" content="Mora Chat منصة شات ذكاء اصطناعي مجانية لتوليد النصوص، البرمجة، تلخيص الملفات، والدردشة التفاعلية. جرب شات بوت AI بديل مجاني على موقعك الآن.">
+
+    <!-- الكلمات المفتاحية -->
+    <meta name="keywords" content="Mora Chat, شات ذكاء اصطناعي مجاني, شات بوت AI, منصة Mora Chat عربية, دردشة تفاعلية مجانية, برمجة مواقع وتطبيقات, تلخيص ملفات AI, روبوت محادثة, AI Assistant, أدوات ذكاء اصطناعي, تجربة AI مباشرة, شات تعليمي, أداة تلخيص نصوص, تطبيق شات مباشر, واجهة مستخدم تفاعلية, منصة AI مجانية, حلول ذكاء اصطناعي, تطوير تطبيقات, مساعدة برمجة مجانية, روبوت تلخيص ملفات, دردشة ذكية مجانية">
+
+    <!-- لغة الصفحة -->
+    <meta name="language" content="ar">
+
+    <!-- إعدادات تطبيق الموبايل (PWA-like) -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0f172a">
+    
+    <!-- حل مشكلة Favicon 404 -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+      body {
+        font-family: 'Cairo', sans-serif;
+        background-color: #0f172a; /* Slate 900 */
+        color: #f8fafc;
+        margin: 0;
+        padding: 0;
+        overscroll-behavior-y: none; /* يمنع السحب لأسفل في الموبايل */
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1e293b; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #475569; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #64748b; 
+      }
+      .glass-panel {
+        background: rgba(30, 41, 59, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .animate-fadeIn {
+          animation: fadeIn 0.5s ease-out;
+      }
+      @keyframes fadeIn {
+          from { opacity: 0; transform: translateY(10px); }
+          to { opacity: 1; transform: translateY(0); }
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+          width: 6px;
+          height: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+          background-color: rgba(255,255,255,0.1);
+          border-radius: 10px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+          background-color: transparent;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.90.1",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
